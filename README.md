@@ -6,10 +6,10 @@ A tiny example plugin for [ttymap](https://github.com/Kohei-Wada/ttymap). Press 
 require("ttymap.pack").setup({
     {
         "ttymap/ttymap-hello",
-        version = "v1.1.1",
+        version = "v2.0.0",
         plugins = { "hello" },
         config  = function()
-            require("ttymap.hello").greeting = "hi"
+            require("hello.config").greeting = "hi"
         end,
     },
 })
