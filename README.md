@@ -7,7 +7,6 @@ require("ttymap.pack").setup({
     {
         "ttymap/ttymap-hello",
         version = "v2.0.0",
-        plugins = { "hello" },
         config  = function()
             require("hello.config").greeting = "hi"
         end,
